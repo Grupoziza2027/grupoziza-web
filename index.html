@@ -3,25 +3,97 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Grupo Ziza</title>
+  <title>Casa Ziza — Ziza Flowers Luxury Events</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Íconos de FontAwesome para el ícono de Instagram -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
 </head>
 <body>
-  <header>
-    <h1>Grupo Ziza</h1>
-    <p>Sitio corporativo en construcción</p>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#inicio">
+        <img class="brand-logo" src="ZIZA FLOWERS LOGO.jpeg" alt="Logo Casa Ziza" />
+        <span class="brand-name">Casa Ziza</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#servicios">Servicios</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto">Contacto</a>
+        <!-- Botón de Instagram en el Header -->
+        <a href="https://www.instagram.com/zizagt/" target="_blank" rel="noopener" class="btn-ig-nav">
+          <i class="fa-brands fa-instagram"></i> @zizagt
+        </a>
+      </nav>
+    </div>
   </header>
-  <main>
-    <section>
-      <img src="IMG_1362.jpeg" alt="Imagen principal de Grupo Ziza" />
+
+  <main id="inicio" class="container">
+    <section class="hero">
+      <div class="hero-content">
+        <div class="eyebrow">Guatemala · 21 años de trayectoria</div>
+        <h1>Experiencias inolvidables y decoración floral de lujo.</h1>
+        <p>
+          Ziza Flowers Luxury Events diseña montajes, ambientaciones y Experience Planning
+          a la medida para celebraciones exclusivas.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#contacto">
+            Agenda tu cita
+          </a>
+          <!-- Botón de Instagram Destacado en Hero -->
+          <a class="btn btn-instagram" href="https://www.instagram.com/zizagt/" target="_blank" rel="noopener">
+            <i class="fa-brands fa-instagram"></i> Seguir en Instagram @zizagt
+          </a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="IMG_1362.jpeg" alt="Decoración de evento Casa Ziza" />
+      </div>
     </section>
-    <section>
+
+    <section id="servicios" class="section">
+      <h2>Servicios</h2>
+      <p class="section-sub">Propuestas pensadas para cada etapa de tu evento.</p>
+      <div class="services-grid">
+        <article class="card">
+          <h3>Decoración de eventos</h3>
+          <p>Diseño floral, estructuras, iluminación ambiental y curaduría de detalles.</p>
+        </article>
+        <article class="card">
+          <h3>Experience Planning</h3>
+          <p>Dirección integral, concepto visual y acompañamiento en cada momento.</p>
+        </article>
+        <article class="card">
+          <h3>Bodas y celebraciones</h3>
+          <p>Escenografía personalizada con enfoque editorial, atemporal y exclusivo.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="galeria" class="section">
       <h2>Galería</h2>
-      <img src="IMG_1383.jpeg" alt="Foto 2" />
-      <img src="IMG_1503.jpeg" alt="Foto 3" />
-      <img src="IMG_1504.jpeg" alt="Foto 4" />
-      <img src="IMG_1510.jpeg" alt="Foto 5" />
-      <img src="IMG_1530.jpeg" alt="Foto 6" />
+      <p class="section-sub">Selección visual de eventos y ambientaciones.</p>
+      <div class="gallery">
+        <img src="IMG_1383.jpeg" alt="Montaje Casa Ziza 2" />
+        <img src="IMG_1503.jpeg" alt="Montaje Casa Ziza 3" />
+        <img src="IMG_1504.jpeg" alt="Montaje Casa Ziza 4" />
+        <img src="IMG_1510.jpeg" alt="Montaje Casa Ziza 5" />
+        <img src="IMG_1530.jpeg" alt="Montaje Casa Ziza 6" />
+      </div>
     </section>
   </main>
+
+  <footer id="contacto" class="site-footer">
+    <div class="container footer-wrap">
+      <div>
+        <strong>Casa Ziza · Ziza Flowers Luxury Events</strong> — Guatemala
+      </div>
+      <div>
+        <a href="https://www.instagram.com/zizagt/" target="_blank" rel="noopener" class="footer-ig-link">
+          <i class="fa-brands fa-instagram"></i> Síguenos en @zizagt
+        </a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
