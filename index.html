@@ -4,147 +4,268 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Casa Ziza — Ziza Flowers Luxury Events</title>
-  <link rel="stylesheet" href="styles.css" />
+  <!-- Tipografías editoriales de lujo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <!-- Íconos -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <!-- CSS con versión para forzar recarga sin caché viejo -->
+  <link rel="stylesheet" href="styles.css?v=3" />
 </head>
 <body>
   <header class="site-header">
     <div class="container nav-wrap">
       <a class="brand" href="#inicio">
         <img class="brand-logo" src="logo-ziza-dorado.jpg" alt="Logo Ziza Flowers Luxury Events" />
-        <span class="brand-name">Casa Ziza</span>
+        <div class="brand-text">
+          <span class="brand-name">Casa Ziza</span>
+          <span class="brand-sub">Luxury Events</span>
+        </div>
       </a>
-      <nav class="nav-links">
-        <a href="#servicios">Servicios</a>
-        <a href="#proceso">Proceso</a>
-        <a href="#galeria">Galería</a>
-        <a href="#contacto">Contacto</a>
-        <a href="https://www.instagram.com/zizagt/" target="_blank" rel="noopener noreferrer" class="btn-ig-nav">
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a class="nav-item" href="#nosotros">Nosotros</a>
+        <a class="nav-item" href="#servicios">Servicios</a>
+        <a class="nav-item" href="#proceso">Proceso</a>
+        <a class="nav-item" href="#contacto">Contacto</a>
+        <a class="btn btn-outline btn-sm" href="https://www.instagram.com/zizagt/" target="_blank" rel="noopener noreferrer">
           <i class="fa-brands fa-instagram"></i> @zizagt
         </a>
       </nav>
     </div>
   </header>
 
-  <main id="inicio" class="container">
-    <section class="hero">
+  <main id="inicio">
+    <!-- HERO PRINCIPAL -->
+    <section class="hero container">
       <div class="hero-content">
         <div class="eyebrow">Guatemala · 21 años de trayectoria</div>
-        <h1>Experiencias inolvidables y decoración floral de lujo.</h1>
-        <p>
-          Ziza Flowers Luxury Events diseña montajes, ambientaciones y Experience Planning
-          a la medida para bodas y celebraciones exclusivas.
+        <h1>Experiencias inolvidables y <em>decoración floral</em> de lujo.</h1>
+        <p class="hero-lead">
+          Ziza Flowers Luxury Events transforma celebraciones en escenarios memorables. Diseñamos montajes florales, ambientación arquitectónica y Experience Planning llave en mano con estándar editorial.
         </p>
         <div class="actions">
-          <a class="btn btn-primary" href="#contacto">Agenda tu cita</a>
-          <a class="btn btn-instagram" href="https://www.instagram.com/zizagt/" target="_blank" rel="noopener noreferrer">
-            <i class="fa-brands fa-instagram"></i> Seguir en @zizagt
+          <a class="btn btn-gold" href="#contacto">
+            Solicitar cotización <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a class="btn btn-outline" href="#servicios">
+            Explorar servicios
           </a>
         </div>
       </div>
+
       <div class="hero-media">
-        <img src="IMG_1362.jpeg" alt="Montaje principal de Casa Ziza" />
-      </div>
-    </section>
-
-    <section class="stats-bar" aria-label="Indicadores">
-      <div class="stat">
-        <strong>21+</strong>
-        <span>Años creando experiencias</span>
-      </div>
-      <div class="stat">
-        <strong>360°</strong>
-        <span>Diseño floral y planning</span>
-      </div>
-      <div class="stat">
-        <strong>GT</strong>
-        <span>Cobertura en Guatemala</span>
-      </div>
-    </section>
-
-    <section id="servicios" class="section">
-      <h2>Servicios</h2>
-      <p class="section-sub">Propuestas editoriales adaptadas a cada etapa del evento.</p>
-      <div class="services-grid">
-        <article class="card">
-          <div class="num">01</div>
-          <h3>Decoración de eventos</h3>
-          <p>Diseño floral, estructuras, iluminación ambiental y curaduría de detalles.</p>
-        </article>
-        <article class="card">
-          <div class="num">02</div>
-          <h3>Experience Planning</h3>
-          <p>Dirección integral, concepto visual y acompañamiento en cada momento.</p>
-        </article>
-        <article class="card">
-          <div class="num">03</div>
-          <h3>Bodas y celebraciones</h3>
-          <p>Escenografía personalizada con enfoque atemporal y de alta exigencia.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="proceso" class="section">
-      <h2>Cómo trabajamos</h2>
-      <p class="section-sub">De la primera idea al montaje final sin fricciones.</p>
-      <div class="process-grid">
-        <article class="step">
-          <div class="num">01</div>
-          <h3>Cita inicial</h3>
-          <p>Escuchamos el estilo, fecha y alcance de la celebración.</p>
-        </article>
-        <article class="step">
-          <div class="num">02</div>
-          <h3>Concepto y propuesta</h3>
-          <p>Definimos paleta, flores, estructuras y cronograma.</p>
-        </article>
-        <article class="step">
-          <div class="num">03</div>
-          <h3>Producción</h3>
-          <p>Coordinación de proveedores y detalles previos al evento.</p>
-        </article>
-        <article class="step">
-          <div class="num">04</div>
-          <h3>Montaje y cierre</h3>
-          <p>Instalación en sitio y supervisión hasta el último detalle.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="galeria" class="section">
-      <h2>Galería</h2>
-      <p class="section-sub">Selección visual del archivo actual del cliente.</p>
-      <div class="gallery">
-        <img src="IMG_1383.jpeg" alt="Montaje Casa Ziza 2" />
-        <img src="IMG_1503.jpeg" alt="Montaje Casa Ziza 3" />
-        <img src="IMG_1504.jpeg" alt="Montaje Casa Ziza 4" />
-        <img src="IMG_1510.jpeg" alt="Montaje Casa Ziza 5" />
-        <img src="IMG_1530.jpeg" alt="Montaje Casa Ziza 6" />
-      </div>
-    </section>
-
-    <section id="contacto" class="section">
-      <div class="cta-box">
-        <div>
-          <div class="eyebrow">Agenda tu cita</div>
-          <h2>¿Listos para planear su próximo evento?</h2>
-          <p class="section-sub" style="margin-bottom: 0;">
-            Pendiente de conectar el enlace directo de WhatsApp o correo oficial del cliente.
-          </p>
+        <div class="hero-frame">
+          <img src="IMG_1362.jpeg" alt="Mesa imperial y montaje floral de lujo por Casa Ziza" />
         </div>
-        <a class="btn btn-primary" href="https://www.instagram.com/zizagt/" target="_blank" rel="noopener noreferrer">
-          Escribir por @zizagt
+        <div class="hero-badge">
+          <span class="badge-num">21+</span>
+          <span class="badge-txt">Años creando eventos exclusivos en Guatemala</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- BARRA DE MÉTRICAS (Inspirada en arquitectura CONAINCO) -->
+    <section class="container">
+      <div class="stats-bar" aria-label="Indicadores de trayectoria">
+        <div class="stat-item">
+          <strong>21+</strong>
+          <span>Años de experiencia comprobada</span>
+        </div>
+        <div class="stat-item">
+          <strong>3</strong>
+          <span>Líneas especializadas de lujo</span>
+        </div>
+        <div class="stat-item">
+          <strong>100%</strong>
+          <span>Ejecución integral llave en mano</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIÉNES SOMOS / SELLO DE MARCA CON FOTOS -->
+    <section id="nosotros" class="section container">
+      <div class="about-grid">
+        <div class="about-images">
+          <img class="about-img-main" src="IMG_1504.jpeg" alt="Detalle de mesa con sello Ziza Flowers" />
+          <img class="about-img-sec" src="IMG_1530.jpeg" alt="Estructura circular floral de bienvenida Ziza Flowers" />
+        </div>
+        <div class="about-copy">
+          <div class="eyebrow">Quiénes Somos</div>
+          <h2>Excelencia estética y cuidado en cada detalle</h2>
+          <p>
+            Con más de dos décadas en Guatemala, en Casa Ziza concebimos cada evento como una obra de autor. Desde la selección botánica hasta estructuras monumentales, mantelería e iluminación, dirigimos cada fase con precisión.
+          </p>
+          <ul class="feature-list">
+            <li>
+              <span class="feature-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></span>
+              <div>
+                <strong>Curaduría floral premium</strong>
+                <p>Composiciones frescas, volúmenes orgánicos y paletas diseñadas a medida.</p>
+              </div>
+            </li>
+            <li>
+              <span class="feature-icon"><i class="fa-solid fa-compass-drafting"></i></span>
+              <div>
+                <strong>Producción llave en mano</strong>
+                <p>Puntualidad rigurosa, montaje técnico seguro y supervisión continua en sitio.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS CON FOTOS INTEGRADAS (Reemplaza la galería suelta) -->
+    <section id="servicios" class="section container">
+      <div class="section-header">
+        <div>
+          <div class="eyebrow">Lo que hacemos</div>
+          <h2>Servicios con acabado de excelencia</h2>
+        </div>
+        <a class="btn btn-outline" href="#contacto">
+          Agendar asesoría <i class="fa-solid fa-arrow-right"></i>
         </a>
+      </div>
+
+      <div class="services-grid">
+        <!-- Servicio 01 -->
+        <article class="service-card">
+          <div class="service-media">
+            <span class="service-tag">01 · Diseño Floral</span>
+            <img src="IMG_1510.jpeg" alt="Arco y diseño floral natural por Casa Ziza" />
+          </div>
+          <div class="service-body">
+            <h3>Decoración Floral &amp; Escenografía</h3>
+            <p>
+              Diseño botánico de alto impacto, arcos ceremoniales, centros de mesa imperiales, estructuras suspendidas e iluminación ambiental que realza cada espacio.
+            </p>
+            <a class="card-cta" href="#contacto">
+              Consultar este servicio <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- Servicio 02 -->
+        <article class="service-card">
+          <div class="service-media">
+            <span class="service-tag">02 · Dirección Integral</span>
+            <img src="IMG_1383.jpeg" alt="Montaje completo bajo carpa transparente por Casa Ziza" />
+          </div>
+          <div class="service-body">
+            <h3>Experience Planning</h3>
+            <p>
+              Conceptualización visual 360°, distribución arquitectónica del salón o jardín, coordinación de proveedores élite y dirección completa de principio a fin.
+            </p>
+            <a class="card-cta" href="#contacto">
+              Consultar este servicio <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+
+        <!-- Servicio 03 -->
+        <article class="service-card">
+          <div class="service-media">
+            <span class="service-tag">03 · Celebraciones</span>
+            <img src="IMG_1503.jpeg" alt="Altar de boda en jardín decorado por Casa Ziza" />
+          </div>
+          <div class="service-body">
+            <h3>Bodas &amp; Eventos Exclusivos</h3>
+            <p>
+              Ambientaciones memorables para bodas destino, recepciones privadas y galas corporativas con un sello atemporal, sofisticado y personalizado.
+            </p>
+            <a class="card-cta" href="#contacto">
+              Consultar este servicio <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROCESO DE TRABAJO (Estilo CONAINCO 01 - 04) -->
+    <section id="proceso" class="section container">
+      <div class="section-header">
+        <div>
+          <div class="eyebrow">Cómo trabajamos</div>
+          <h2>De la primera idea al montaje final</h2>
+        </div>
+      </div>
+
+      <div class="process-grid">
+        <article class="step-card">
+          <div class="step-num">01</div>
+          <h3>Cita de Descubrimiento</h3>
+          <p>Escuchamos tu visión, evaluamos la locación, fecha, número de invitados y estilo deseado.</p>
+        </article>
+
+        <article class="step-card">
+          <div class="step-num">02</div>
+          <h3>Propuesta &amp; Concepto</h3>
+          <p>Presentamos paleta cromática, selección floral, mobiliario, plano visual y presupuesto transparente.</p>
+        </article>
+
+        <article class="step-card">
+          <div class="step-num">03</div>
+          <h3>Producción &amp; Curaduría</h3>
+          <p>Coordinamos logística técnica, flores frescas de exportación, estructuras e iluminación.</p>
+        </article>
+
+        <article class="step-card">
+          <div class="step-num">04</div>
+          <h3>Montaje Llave en Mano</h3>
+          <p>Ejecución puntual en sitio con supervisión al milímetro para que disfrutes sin preocupaciones.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACTO / CIERRE DE CONVERSIÓN -->
+    <section id="contacto" class="section container">
+      <div class="cta-panel">
+        <div class="cta-copy">
+          <div class="eyebrow">Contáctenos</div>
+          <h2>¿Tienes una fecha o celebración en mente?</h2>
+          <p>
+            Nuestro equipo está listo para diseñar una propuesta a la altura de tu evento en Ciudad de Guatemala, Antigua o destinos exclusivos.
+          </p>
+          <div class="contact-meta">
+            <div class="meta-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Ciudad de Guatemala y cobertura nacional</span>
+            </div>
+            <div class="meta-item">
+              <i class="fa-brands fa-instagram"></i>
+              <span>Atención directa vía @zizagt</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-actions">
+          <a class="btn btn-gold btn-block" href="https://www.instagram.com/zizagt/" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-instagram"></i> Agendar cita por Instagram
+          </a>
+          <a class="btn btn-outline btn-block" href="#inicio">
+            Volver arriba
+          </a>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-wrap">
-      <div><strong>Casa Ziza · Ziza Flowers Luxury Events</strong> — Guatemala</div>
-      <a href="https://www.instagram.com/zizagt/" target="_blank" rel="noopener noreferrer" class="footer-ig-link">
-        <i class="fa-brands fa-instagram"></i> @zizagt
-      </a>
+      <div class="footer-brand">
+        <img src="logo-ziza-dorado.jpg" alt="Logo Casa Ziza" class="footer-logo" />
+        <div>
+          <strong>Casa Ziza · Ziza Flowers Luxury Events</strong>
+          <span>Transformando eventos en Guatemala por más de 21 años</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a class="btn btn-outline btn-sm" href="https://www.instagram.com/zizagt/" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-instagram"></i> Síguenos en @zizagt
+        </a>
+      </div>
     </div>
   </footer>
 </body>
